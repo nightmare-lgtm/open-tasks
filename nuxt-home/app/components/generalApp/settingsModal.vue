@@ -23,7 +23,7 @@ function closeModal(){
 
 <template>
  <div class="settings-container" v-if="props.modelValue">
-  <div class="settings-backdrop"></div>
+  <div class="settings-backdrop" @click="closeModal"></div>
   <div class="settings-content" :style="bgStyle" >
     <div class="settings-content-header">
       <h1 class="main-header" :class="{noDefault: !isDefault}">{{ t('settings.settingsTitle') }}</h1>

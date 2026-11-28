@@ -16,15 +16,15 @@ function closeModal(){
 
 <template>
  <div class="warning-container" v-if="props.modelValue">
-  <div class="warning-backdrop"></div>
+  <div class="warning-backdrop" @click="closeModal"></div>
     <div class="warning-content">
-      <h1 class="text-center">Вы действительно собираетесь сделать это?</h1>
+      <h1 class="text-center main-header">Вы действительно собираетесь закрыть задачу?</h1>
       <div class="warning-text">
-        <h4 class="">Может привести к плохим последствиям!</h4>
+        <h4 class="">Закрытие задачи приведет к ее полному и безвозвратному удалению</h4>
       </div>
       <div class="warning-footer">
-        <button class="insomnia-btn">Продолжить</button>
-         <button class="insomnia-btn " @click="closeModal">Отменить</button>
+        <button class="insomnia-btn " @click="closeModal">Отменить</button>
+        <button class="insomnia-btn btn-close-task">Закрыть</button>
       </div>
     </div>
  </div>
@@ -35,27 +35,47 @@ function closeModal(){
     display: flex;
     justify-content: center;
     align-items: center;
-    width: auto;
-    height: auto;
+    width: 100%;
+    height: 100%;
     position: fixed;
     inset: 0;
     z-index: 9999;
 }
 .warning-content {
   position: relative;
+  z-index: 1;
   display: flex;
   padding: 20px;
-  width: min(800px, calc(100vw- 
-  40px));
-  height: min(400px, calc(100vh - 40px));
+  width: min(800px, calc(100vw - 40px)); 
+  height: min(350px, calc(100vh - 40px)); 
   overflow: auto;
   flex-direction: column;
   align-items: center;
-  border:1px solid #FF9900;
-  border-radius: 10px;
-  background-color: #2A2015;
-  color:#E0E0E0;
+  background-color: #121214; 
+  border: 1px solid #D8BFD8; 
+  box-shadow: 0 0 30px rgba(139, 0, 0, 0.4); 
+  border-radius: 8px;
+  color: #d1d1d1;
 }
+
+.main-header {
+  font-family: 'Oswald', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #ff3333; 
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  text-shadow: 0 0 15px rgba(255, 51, 51, 0.5);
+}
+
+.warning-text h4 {
+  font-family: 'Libre Franklin', sans-serif;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #a0a0a0; 
+  margin: 0;
+}
+
 .warning-footer {
   display: flex;
   justify-content: space-between;
@@ -74,7 +94,17 @@ function closeModal(){
 }
 
 .warning-text{
- position: absolute;
- top:50%;
+ display: flex;
+  flex-grow: 1; 
+  align-items: center;
+  text-align: center;
+  max-width: 80%;
 }
+
+.insomnia-btn.btn-close-task {
+  background: #8b0000 !important; 
+
+}
+
+
 </style>

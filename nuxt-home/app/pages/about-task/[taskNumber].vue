@@ -121,7 +121,7 @@ if(currentTask?.address){
         <div class="col-xl-6 mt-2 map-container">
           <client-only>
             <map-component
-            :lat="Number(coordinatesTask[1])"
+              :lat="Number(coordinatesTask[1])"
               :long="Number(coordinatesTask[0])"
             >
             </map-component>
@@ -197,6 +197,7 @@ if(currentTask?.address){
 .btn-connect {
   color: black !important;
   margin:10px;
+  padding: 5px;
 }
 
 .map-container {

@@ -149,7 +149,7 @@ function addTask(){
         </div>
           
         <div class="modal-footer mt-4 ">
-          <button class="btn-local btn-cansell " @click="step=0">{{t('addTask.btnTitles.back')}}</button>
+          <button class="insomnia-btn btn-cansell btn-local" @click="step=0">{{t('addTask.btnTitles.back')}}</button>
           <button class="insomnia-btn btn-local" @click="addTask">{{t('addTask.btnTitles.create')}}</button>
         </div>
     </div>
@@ -231,7 +231,7 @@ h4 {
 
 .btn-local {
     width: 15vw;
-    margin-left: 8vw;
+
 }
 
 .btn-cansell {
