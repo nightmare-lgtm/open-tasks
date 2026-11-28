@@ -50,6 +50,12 @@
             "next": "Kelesi"
         }
     },
+    "closeTask": {
+        "title": "Тапсырманы жабуға шынымен көз жеткіздіңіз бе?",
+        "description": "Тапсырманы жабу оның толық және қайтарымсыз жойылуына әкеп соғады",
+        "cancel": "Бас тарту",
+        "confirm": "Жабу"
+    },
     "settings": {
         "settingsTitle": "Parametrler",
         "btnTitles": {

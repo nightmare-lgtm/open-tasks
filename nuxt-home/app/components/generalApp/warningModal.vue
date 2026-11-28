@@ -1,4 +1,5 @@
 <script setup lang ="ts">
+const { t } = useI18n()
 const props = defineProps<{
   modelValue: boolean
 }>()
@@ -18,13 +19,13 @@ function closeModal(){
  <div class="warning-container" v-if="props.modelValue">
   <div class="warning-backdrop" @click="closeModal"></div>
     <div class="warning-content">
-      <h1 class="text-center main-header">Вы действительно собираетесь закрыть задачу?</h1>
+      <h1 class="text-center main-header">{{ t('closeTask.title') }}</h1>
       <div class="warning-text">
-        <h4 class="">Закрытие задачи приведет к ее полному и безвозвратному удалению</h4>
+        <h4>{{ t('closeTask.description') }}</h4>
       </div>
       <div class="warning-footer">
-        <button class="insomnia-btn " @click="closeModal">Отменить</button>
-        <button class="insomnia-btn btn-close-task">Закрыть</button>
+        <button class="insomnia-btn " @click="closeModal">{{ t('closeTask.cancel') }}</button>
+        <button class="insomnia-btn btn-close-task">{{ t('closeTask.confirm') }}</button>
       </div>
     </div>
  </div>
