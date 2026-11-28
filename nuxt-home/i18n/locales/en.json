@@ -50,6 +50,12 @@
             "next": "Further"
         } 
     },
+    "closeTask": {
+        "title": "Are you sure you want to close the task?",
+        "description": "Closing the task will result in its complete and irreversible deletion",
+        "cancel": "Cancel",
+        "confirm": "Close"
+    },
     "settings": {
         "settingsTitle": "Settings",
         "btnTitles": {
