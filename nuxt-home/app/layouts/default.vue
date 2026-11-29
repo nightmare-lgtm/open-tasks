@@ -25,7 +25,8 @@ async function addTask(task: addTaskModel) {
         address: task.locationTask,
         description: task.descriptionTask,
         taskNumber: task.taskNumber,
-        contaktsModel: task.contaktsModel
+        contaktsModel: task.contaktsModel,
+        canDelete: true
     }
     
     //добавить всплывашки 

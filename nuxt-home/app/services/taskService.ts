@@ -10,7 +10,7 @@ export default class postService  {
         return await $appAPI('/allTasks')
     }
 
-    async getTaskById(id:string){
+    async getTaskById(id:string):Promise<task>{
         //потом написать так, чтобы не переносить в каждом методе
         const {$appAPI} = useNuxtApp()
         return await $appAPI(`task/${id}`)
@@ -19,9 +19,16 @@ export default class postService  {
     async createTask(task: createTaskDTO){
         const {$appAPI} = useNuxtApp()
         return await $appAPI('/allTasks',{
-            method: 'post',
+            method: 'POST',
             body: task
 
+        })
+    }
+
+    async closeTask(id:string){
+        const {$appAPI} = useNuxtApp()
+        return await $appAPI(`task/${id}`,{
+            method: 'DELETE'
         })
     }
 }

@@ -5,6 +5,7 @@ export type task = {
     address: string,
     description: string,
     taskNumber: number,
+    canDelete: boolean //это поле пока для демонстрации.
     contaktsModel: contactsModel
 }
 

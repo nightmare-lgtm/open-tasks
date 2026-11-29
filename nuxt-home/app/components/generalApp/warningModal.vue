@@ -5,7 +5,8 @@ const props = defineProps<{
 }>()
 
 const emit = defineEmits<{
-   'update:modelValue': [value:boolean]
+   'update:modelValue': [value:boolean],
+   'closeTask':[]
 }>()
 
 
@@ -25,7 +26,7 @@ function closeModal(){
       </div>
       <div class="warning-footer">
         <button class="insomnia-btn " @click="closeModal">{{ t('closeTask.cancel') }}</button>
-        <button class="insomnia-btn btn-close-task">{{ t('closeTask.confirm') }}</button>
+        <button class="insomnia-btn btn-close-task" @click="emit('closeTask')">{{ t('closeTask.confirm') }}</button>
       </div>
     </div>
  </div>

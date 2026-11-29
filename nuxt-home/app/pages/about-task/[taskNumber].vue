@@ -8,6 +8,9 @@ import type { task } from '~/types/tasks';
 
 import mapComponent from '~/components/taskNumber/mapComponent.vue';
 import WarningModal from '~/components/generalApp/warningModal.vue';
+import { useDeleteTask } from '~/composables/tasks/useDeleteTasl';
+import { useNotify } from '~/composables/helpers/useNotify';
+import { m } from 'vue-router/dist/router-CWoNjPRp.mjs';
 
 definePageMeta({
     layout: 'default'
@@ -17,6 +20,10 @@ const {t} = useI18n()
 
 const useTaskService = new taskService()
 const useGeoCoderService = new GeoCoder()
+
+const {deleteTask} = useDeleteTask()
+const{ createNotify } = useNotify() 
+
 const route = useRoute()
 
 const isShowConnectModal = ref(false)
@@ -51,14 +58,13 @@ function parseParamsUrl(params:string | string[] | undefined):number{
   return resultNumber
   }
 }
-console.log(route.params)
+
 const currentTaskNumber = parseParamsUrl(route.params.taskNumber)
 const currentTask:task | undefined = returnTaskByNumber(currentTaskNumber)
 
 const isVisibleConfirm = ref<boolean>(false);
 
 function convertGeocoderCoordinates(coordinates: any) {
-  console.log(coordinates.value)
   const pos =
     coordinates.value.response
       .GeoObjectCollection.featureMember[0]
@@ -70,11 +76,20 @@ function convertGeocoderCoordinates(coordinates: any) {
 if(currentTask?.address){ 
   const {data: geoCode, error: geCodeError} = await useAsyncData<any>( 
     ()=>useGeoCoderService.getGeocode(currentTask?.address) ) 
-    console.log(geoCode.value)
-    // coordinatesTask.value = convertGeocoderCoordinates(geoCode) 
-    console.log(coordinatesTask.value) 
-  coordinatesTask.value = convertGeocoderCoordinates(geoCode)
-  console.log(coordinatesTask.value)
+    coordinatesTask.value = convertGeocoderCoordinates(geoCode)
+  }
+
+  async function closeTask(){
+    if(!currentTask) return
+    try {
+     await deleteTask(currentTask)
+     createNotify("success", "задача успешно закрыта")
+    }
+    catch(e) {
+      //проверять error по типам
+      createNotify("error", "вы не можете закрыть данную задачу")
+    }
+    
   }
 
 
@@ -145,6 +160,7 @@ if(currentTask?.address){
 
     <warning-modal
       v-model="isVisibleConfirm"
+      @close-task="closeTask"
     />
 </template>
 
