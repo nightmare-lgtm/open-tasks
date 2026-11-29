@@ -11,6 +11,7 @@ import WarningModal from '~/components/generalApp/warningModal.vue';
 import { useDeleteTask } from '~/composables/tasks/useDeleteTasl';
 import { useNotify } from '~/composables/helpers/useNotify';
 import { m } from 'vue-router/dist/router-CWoNjPRp.mjs';
+import { TaskPermissionError } from '~/core/errors/taskErrors';
 
 definePageMeta({
     layout: 'default'
@@ -86,8 +87,12 @@ if(currentTask?.address){
      createNotify("success", "задача успешно закрыта")
     }
     catch(e) {
-      //проверять error по типам
-      createNotify("error", "вы не можете закрыть данную задачу")
+      if(e instanceof TaskPermissionError ) {
+        createNotify("error", "вы не можете закрыть данную задачу")
+      } else {
+          createNotify("error", "ошибка при закрытии задачи")
+      }
+ 
     }
     
   }
