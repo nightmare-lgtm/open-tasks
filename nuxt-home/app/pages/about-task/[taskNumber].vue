@@ -84,7 +84,9 @@ if(currentTask?.address){
     if(!currentTask) return
     try {
      await deleteTask(currentTask)
+     await navigateTo('/', {replace:true})
      createNotify("success", "задача успешно закрыта")
+     
     }
     catch(e) {
       if(e instanceof TaskPermissionError ) {

@@ -22,7 +22,7 @@ const contaktsModel = reactive<contactsModel>({
 })
 
 const {data: allTasks, error: allTasksError } = await useAsyncData<task[]>('allTasks',
-    ()=>useTaskService.getAllTasks(),
+    ()=> useTaskService.getAllTasks(),
     {
         default:()=>[]
     }

@@ -15,7 +15,7 @@ const { modelSettings } = useSettingsModal()
 <template>
   <div class="global">
   <NuxtLayout>
-     <NuxtPage/>
+     <NuxtPage :transition="{name: 'page', mode: 'out-in'}"/>
      <v-snackbar
         v-model="modelNotify.isShow"
         timeout="10000"
@@ -54,6 +54,10 @@ const { modelSettings } = useSettingsModal()
 .global{
   background-color: #C0C0C0;
   padding: 2px;
+}
+
+.insomnia-snackbar { 
+  z-index: 99999 !important;
 }
 
 .insomnia-notify {
@@ -117,5 +121,20 @@ const { modelSettings } = useSettingsModal()
 .insomnia-notify--error .insomnia-icon,
 .insomnia-notify--error .insomnia-title {
   color: #F04B6A !important;
+}
+
+.page-enter-active,
+.page-leave-active {
+  transition: opacity 0.5s ease, transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.page-enter-from {
+  opacity: 0;
+  transform: scale(0.95); 
+}
+
+.page-leave-to {
+  opacity: 0;
+  transform: scale(1.05); 
 }
 </style>

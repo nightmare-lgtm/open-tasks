@@ -27,7 +27,7 @@ export default class postService  {
 
     async closeTask(id:string){
         const {$appAPI} = useNuxtApp()
-        return await $appAPI(`task/${id}`,{
+        return await $appAPI(`allTasks/${id}`,{
             method: 'DELETE'
         })
     }

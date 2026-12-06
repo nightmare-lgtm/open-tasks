@@ -63,6 +63,7 @@ function openCard(taskNumber:number){
 .main-page {
   background-color: var(--main-bg-color, #20232A);
   padding: 10px 10px 100px 10px;
+  height: 100%;
 }
 
 .active-task-head {
