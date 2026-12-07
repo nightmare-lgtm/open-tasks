@@ -72,7 +72,9 @@ function closeModal(){
           </button>
         </div>
       </details>
+      <span class="atmosphere-header" :class="{noDefault: !isDefault}">Атмосфера</span>
       <div class="slider-wrapper">
+      
         <v-slider
           :min="0"
           :max="360"
@@ -135,6 +137,7 @@ function closeModal(){
   color: #9a9388;
   line-height: 1.2; 
   position: relative;
+  margin-left: 1vw;
 }
 
 .settings-content-header {
@@ -159,7 +162,13 @@ function closeModal(){
 .slider-wrapper {
   width: 100%;
   max-width: 500px; 
-  margin: 20px auto 0 auto; 
+  margin: 8px auto 0 auto; 
+}
+
+.atmosphere-header {
+  text-align: center;
+  font-size: 1.5rem;
+  margin-left: 1vw;
 }
 
 .slider-wrapper :deep(.v-slider-track__background) {
@@ -181,8 +190,6 @@ function closeModal(){
   display: flex;
   align-items: center;
   width: 100%;
-  
-
   justify-content: center;
   color: #9a9388;
   flex-direction: column;
@@ -243,11 +250,11 @@ details[open] .lang-summary::before {
 }
 
 .lang-summary.noDefault::before {
-  border-left-color: black;
+  border-left-color: #FFA07A;
 }
 
 .noDefault {
-  color:black
+  color:#FFA07A;
 }
 
 </style>
