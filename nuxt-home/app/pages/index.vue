@@ -1,6 +1,6 @@
 <script  setup lang="ts">
 const { t } = useI18n()
-const {bgStyle} = useColorBackground()
+const { bgStyle } = useColorBackground()
 
 definePageMeta({
     layout: 'default'
@@ -14,21 +14,21 @@ import { useColorBackground } from '~/composables/general/useSettingsApp'
 
 const useTaskService = new taskService()
 
-const {
-    data: allTasks,
-    error: allTasksError,
-} = await useAsyncData<task[]>(
+const {data: allTasks, error: allTasksError, refresh: refreshAllTasks} = await useAsyncData<task[]>(
     'allTasks',
-    () => useTaskService.getAllTasks(),
-    {
-        default:()=>[]
-    }
-)   
-
+        () => useTaskService.getAllTasks(),
+        {
+            default:()=>[]
+        }
+    )   
 
 function openCard(taskNumber:number){
     navigateTo(`/about-task/${taskNumber}`)
 }
+
+onMounted(async ()=> {
+    await refreshAllTasks()
+})
 
 
 </script>
