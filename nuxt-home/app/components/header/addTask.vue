@@ -35,7 +35,6 @@ const dataAddTaskModel = reactive<addTaskModel>({
     descriptionTask: "",
     taskNumber: allTasks.value.length+1,
     contaktsModel: contaktsModel
-    
 })
 
 
@@ -53,8 +52,6 @@ watch(()=>props.modelValue, (newVal ) => {
   }
 })
 
-
-
 function closeModalTask(){
   emit('update:modelValue',false)
 }
@@ -62,7 +59,6 @@ function closeModalTask(){
 function addTask(){
     emit('addTask',dataAddTaskModel)
 }
-
 
 </script>
 
@@ -231,7 +227,7 @@ h4 {
 
 .btn-local {
     width: 15vw;
-
+    margin-left: 8vw;
 }
 
 .btn-cansell {
