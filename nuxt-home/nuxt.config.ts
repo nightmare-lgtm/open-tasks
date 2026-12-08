@@ -9,12 +9,12 @@ export default defineNuxtConfig({
   ],
   app:{
         head: {
-      title: 'заказы', 
+      title: 'OpenTasks - Доска задач', 
       htmlAttrs: {
         lang: 'en',
       },
       link: [
-        { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' },
+        { rel: 'icon', type: 'image/svg+xml', href: '/main-favicon.svg' },
       ],
     },
   },

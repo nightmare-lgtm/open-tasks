@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="eye" cx="50%" cy="55%" r="60%">
+      <stop offset="0%" stop-color="#ffb0b0"/>
+      <stop offset="55%" stop-color="#ff3038"/>
+      <stop offset="100%" stop-color="#8b0008"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+
+  <rect width="128" height="128" rx="24" fill="#080607"/>
+
+  <g transform="translate(0 2)">
+  <!-- Soft red glow -->
+  <g fill="#ff101c" opacity=".7" filter="url(#glow)">
+    <ellipse cx="33" cy="65" rx="25" ry="19"/>
+    <ellipse cx="95" cy="65" rx="25" ry="19"/>
+  </g>
+
+  <!-- Eyes: separated by a 12-unit central gap -->
+  <g fill="url(#eye)">
+    <path d="M8 60 Q33 28 58 60 Q33 92 8 60Z"/>
+    <path d="M70 60 Q95 28 120 60 Q95 92 70 60Z"/>
+  </g>
+
+  <!-- Pupils -->
+  <g fill="#080607">
+    <ellipse cx="33" cy="60" rx="10" ry="15"/>
+    <ellipse cx="95" cy="60" rx="10" ry="15"/>
+  </g>
+
+  <!-- Highlights -->
+  <g fill="#ffdada">
+    <circle cx="36" cy="53" r="2"/>
+    <circle cx="98" cy="53" r="2"/>
+  </g>
+  </g>
+</svg>

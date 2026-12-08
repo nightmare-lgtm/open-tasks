@@ -5,8 +5,7 @@
      "taskCard": {
         "taskNumber": "Order №",
         "taskPayment": "Payment: ",
-        "taskLocation": "Location: ",
-        "taskMore": "More: "
+        "taskLocation": "Location"
     },
       "aboutTask": {
         "taskName": "Title: ",
