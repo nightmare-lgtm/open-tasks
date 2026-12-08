@@ -59,7 +59,9 @@
     "settings": {
         "settingsTitle": "Parametrler",
         "btnTitles": {
-            "Language": "Til"
+            "Language": "Til",
+            "Atmosphere": "Atmosfera"
+
         }
     }
 }

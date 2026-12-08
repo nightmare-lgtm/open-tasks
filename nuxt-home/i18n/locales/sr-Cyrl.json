@@ -59,7 +59,8 @@
     "settings": {
         "settingsTitle": "Подешавања",
         "btnTitles": {
-            "Language": "Језик"
+            "Language": "Језик",
+            "Atmosphere": "Atmosfera"
         }
     }
 }

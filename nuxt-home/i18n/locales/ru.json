@@ -60,7 +60,8 @@
     "settings": {
         "settingsTitle": "Настройки",
         "btnTitles": {
-            "Language": "Язык"
+            "Language": "Язык",
+            "Atmosphere": "Атмосфера"
         }
     }
 }

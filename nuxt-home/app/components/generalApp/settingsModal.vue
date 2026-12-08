@@ -72,7 +72,7 @@ function closeModal(){
           </button>
         </div>
       </details>
-      <span class="atmosphere-header" :class="{noDefault: !isDefault}">Атмосфера</span>
+      <span class="atmosphere-header" :class="{noDefault: !isDefault}">{{t('settings.btnTitles.Atmosphere')}}</span>
       <div class="slider-wrapper">
       
         <v-slider
