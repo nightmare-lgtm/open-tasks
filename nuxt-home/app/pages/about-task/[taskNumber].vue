@@ -10,7 +10,6 @@ import mapComponent from '~/components/taskNumber/mapComponent.vue';
 import WarningModal from '~/components/generalApp/warningModal.vue';
 import { useDeleteTask } from '~/composables/tasks/useDeleteTasl';
 import { useNotify } from '~/composables/helpers/useNotify';
-import { m } from 'vue-router/dist/router-CWoNjPRp.mjs';
 import { TaskPermissionError } from '~/core/errors/taskErrors';
 
 definePageMeta({
