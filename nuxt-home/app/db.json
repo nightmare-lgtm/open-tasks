@@ -1,34 +1,6 @@
 {
   "allTasks": [
     {
-      "title": "работа с металлом",
-      "price": "900",
-      "address": "михайловск",
-      "description": "отработать с металлом сварить шкаф",
-      "taskNumber": 1,
-      "contaktsModel": {
-        "phoneNumber": "89283099369",
-        "tg": "@rerter",
-        "max": "",
-        "wa": ""
-      },
-      "id": "tTAuoAxKVNA"
-    },
-    {
-      "title": "работа с деревом",
-      "price": "550рублей",
-      "address": "Евпатория",
-      "description": "отработать с деревом сделать кучу вырезок, выжигателем в том числе",
-      "taskNumber": 2,
-      "contaktsModel": {
-        "phoneNumber": "5784578478587458",
-        "tg": "SssssTrl",
-        "max": "",
-        "wa": "ww"
-      },
-      "id": "IRNtWTVO3lY"
-    },
-    {
       "title": "ddd",
       "price": "ddd",
       "address": "dd",
@@ -40,77 +12,8 @@
         "max": "",
         "wa": ""
       },
+      "canDelete": false,
       "id": "dtDyDFMdwwE"
-    },
-    {
-      "title": "Работа с мойкой",
-      "price": "900Р",
-      "address": "Геленджик, Луначарского 96",
-      "description": "Сделать мойку под высоким  давлением",
-      "taskNumber": 4,
-      "contaktsModel": {
-        "phoneNumber": "83494949300",
-        "tg": "@tort",
-        "max": "@tort",
-        "wa": "@tort"
-      },
-      "id": "MUW8kHBB-KY"
-    },
-    {
-      "title": "кормить собак",
-      "price": "кормить собак",
-      "address": "Кисловодск, Ленина 75",
-      "description": "кормить собак",
-      "taskNumber": 5,
-      "contaktsModel": {
-        "phoneNumber": "кормить собак",
-        "tg": "кормить собак",
-        "max": "кормить собак",
-        "wa": "кормить собак"
-      },
-      "id": "dKAmjefpGno"
-    },
-    {
-      "title": "НОВЫЙ",
-      "price": "НОВЫЙ",
-      "address": "Воркута, Ленина 45",
-      "description": "НОВЫЙ",
-      "taskNumber": 6,
-      "contaktsModel": {
-        "phoneNumber": "88033333333",
-        "tg": "НОВЫЙ",
-        "max": "НОВЫЙ",
-        "wa": "НОВЫЙ"
-      },
-      "id": "gYFwKKMDYG4"
-    },
-    {
-      "title": "",
-      "price": "",
-      "address": "",
-      "description": "",
-      "taskNumber": 7,
-      "contaktsModel": {
-        "phoneNumber": "",
-        "tg": "",
-        "max": "",
-        "wa": ""
-      },
-      "id": "mq17e5POyXc"
-    },
-    {
-      "title": "работа с водой",
-      "price": "9000Р",
-      "address": "Сочи, винограданая 45",
-      "description": "работа с водой",
-      "taskNumber": 8,
-      "contaktsModel": {
-        "phoneNumber": "828282829",
-        "tg": "828282829",
-        "max": "828282829",
-        "wa": "828282829"
-      },
-      "id": "2OmD__ij3rQ"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
